@@ -1,0 +1,39 @@
+{
+    "project": "TachyonPulse",
+    "timestamp": "2026-12-26T13:50:17.824371+00:00",
+    "system": {
+        "cpu_usage": 7.0,
+        "memory_usage": 65.1
+    },
+    "process": {
+        "process_id": 14012,
+        "process_name": "python.exe",
+        "memory_mb": 23.13,
+        "thread_count": 5
+    },
+    "threads": [
+        {
+            "thread_name": "MainThread",
+            "thread_id": 14048,
+            "is_alive": true
+        }
+    ],
+    "async_tasks": [
+        {
+            "task_name": "Task-One",
+            "status": "Completed",
+            "execution_time": 1.01
+        },
+        {
+            "task_name": "Task-Two",
+            "status": "Completed",
+            "execution_time": 2.016
+        },
+        {
+            "task_name": "Task-Three",
+            "status": "Completed",
+            "execution_time": 3.005
+        }
+    ],
+    "collection_duration": 3.217
+}
