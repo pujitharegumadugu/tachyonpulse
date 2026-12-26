@@ -1,4 +1,4 @@
-
+import asyncio
 from fastapi import FastAPI
 import time
 import psutil
@@ -25,4 +25,76 @@ def system():
     return {
         "cpu_usage": psutil.cpu_percent(interval=0.2),
         "memory_usage": psutil.virtual_memory().percent
+    }
+@app.get("/cpu")
+def cpu_workload():
+    start_time = time.perf_counter()
+
+    result = 0
+    for number in range(500_000):
+        result += number * number
+
+    execution_time = time.perf_counter() - start_time
+
+    return {
+        "task": "CPU Workload Simulation",
+        "result": result,
+        "execution_time": round(execution_time, 3),
+        "status": "Completed"
+    }
+@app.get("/async")
+async def async_workload():
+
+    async def task_one():
+        await asyncio.sleep(2)
+        return "Task One Completed"
+
+    async def task_two():
+        await asyncio.sleep(3)
+        return "Task Two Completed"
+
+    async def task_three():
+        await asyncio.sleep(1)
+        return "Task Three Completed"
+
+    start_time = time.perf_counter()
+
+    results = await asyncio.gather(
+        task_one(),
+        task_two(),
+        task_three()
+    )
+
+    execution_time = time.perf_counter() - start_time
+
+    return {
+        "task": "Async Workload Simulation",
+        "results": results,
+        "execution_time": round(execution_time, 2),
+        "status": "Completed"
+    }
+@app.get("/blocking")
+async def blocking_workload():
+    start_time = time.perf_counter()
+
+    time.sleep(1)
+
+    execution_time = time.perf_counter() - start_time
+
+    return {
+        "task": "Event Loop Blocking Simulation",
+        "blocking_duration": round(execution_time, 2),
+        "status": "Completed"
+    }
+@app.get("/memory")
+def memory_workload():
+    data = bytearray(5 * 1024 * 1024)
+
+    allocated_memory = len(data) / (1024 * 1024)
+
+    return {
+        "task": "Memory Workload Simulation",
+        "allocated_memory": allocated_memory,
+        "unit": "MB",
+        "status": "Completed"
     }
