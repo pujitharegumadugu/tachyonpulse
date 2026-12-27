@@ -1,3 +1,6 @@
+import sys
+import threading
+import traceback
 import asyncio
 from fastapi import FastAPI
 import time
@@ -97,4 +100,65 @@ def memory_workload():
         "allocated_memory": allocated_memory,
         "unit": "MB",
         "status": "Completed"
+    }
+@app.get("/health")
+def health():
+    return {
+        "status": "Healthy",
+        "timestamp": time.time()
+    }
+@app.get("/health-delay")
+def health_delay():
+    time.sleep(10)
+    return {
+        "status": "Delayed response"
+    }
+
+@app.get("/debug/snapshot")
+async def debug_snapshot():
+
+    frames = sys._current_frames()
+    thread_dumps = []
+
+    for thread in threading.enumerate():
+        frame = frames.get(thread.ident)
+
+        if frame is not None:
+            thread_dumps.append({
+                "thread_name": thread.name,
+                "thread_id": thread.ident,
+                "stack_trace": "".join(
+                    traceback.format_stack(frame)
+                )
+            })
+
+    coroutine_dumps = []
+
+    for task in asyncio.all_tasks():
+        task_frames = task.get_stack()
+
+        coroutine_dumps.append({
+            "task_name": task.get_name(),
+            "task_id": id(task),
+            "stack_trace": "".join(
+                line
+                for frame in task_frames
+                for line in traceback.format_stack(frame)
+            )
+        })
+
+    return {
+        "application": "TachyonPulse",
+        "thread_count": len(thread_dumps),
+        "coroutine_count": len(coroutine_dumps),
+        "threads": thread_dumps,
+        "coroutines": coroutine_dumps
+    }
+
+    return {
+        "application": "TachyonPulse",
+        "thread_count": len(thread_dumps),
+        "coroutine_count": len(coroutine_dumps),
+        "threads": thread_dumps,
+        "coroutines": coroutine_dumps
     }
