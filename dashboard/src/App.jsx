@@ -1,5 +1,7 @@
 
 import "./App.css";
+import FlameGraph from "./components/FlameGraph";
+import sampleProfile from "./data/sampleProfile";
 
 function App() {
   return (
@@ -36,6 +38,8 @@ function App() {
         </div>
       </div>
 
+      <FlameGraph data={sampleProfile} />
+
       <footer>
         TachyonPulse | Performance Monitoring System
       </footer>
@@ -44,4 +48,3 @@ function App() {
 }
 
 export default App;
-

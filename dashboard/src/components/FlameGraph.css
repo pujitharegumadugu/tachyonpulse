@@ -1,0 +1,19 @@
+
+.flamegraph-container {
+  background: #1e293b;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  overflow-x: auto;
+}
+
+.flamegraph-container h2 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.flamegraph-container p {
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
