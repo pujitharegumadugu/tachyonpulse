@@ -1,0 +1,23 @@
+{
+    "project": "TachyonPulse",
+    "before": {
+        "timestamp": "2026-12-27T09:33:04.149876+00:00",
+        "cpu_usage": 6.2,
+        "memory_usage": 67.4,
+        "process_memory_mb": 17.07,
+        "active_threads": 4
+    },
+    "after": {
+        "timestamp": "2026-12-27T09:33:10.171310+00:00",
+        "cpu_usage": 2.8,
+        "memory_usage": 67.7,
+        "process_memory_mb": 17.08,
+        "active_threads": 4
+    },
+    "difference": {
+        "cpu_usage": -3.4,
+        "memory_usage": 0.3,
+        "process_memory_mb": 0.01,
+        "active_threads": 0
+    }
+}
