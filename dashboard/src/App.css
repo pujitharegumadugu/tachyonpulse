@@ -76,3 +76,46 @@ footer {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+.live-monitoring {
+  background: #1e293b;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+}
+
+.live-monitoring h2 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.metric-card {
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+}
+
+.metric-card h3 {
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+.metric-card p {
+  color: #38bdf8;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+@media (max-width: 700px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

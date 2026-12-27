@@ -1,4 +1,4 @@
-
+import LiveMonitoring from "./components/LiveMonitoring";
 import "./App.css";
 import FlameGraph from "./components/FlameGraph";
 import sampleProfile from "./data/sampleProfile";
@@ -38,6 +38,8 @@ function App() {
         </div>
       </div>
 
+      <LiveMonitoring />
+      
       <FlameGraph data={sampleProfile} />
 
       <footer>
