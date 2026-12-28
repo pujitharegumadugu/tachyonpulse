@@ -1,0 +1,17 @@
+{
+    "project": "TachyonPulse",
+    "analysis": {
+        "cpu_analysis": {
+            "difference": -3.4,
+            "status": "Decreased"
+        },
+        "memory_analysis": {
+            "difference": 0.3,
+            "status": "Increased"
+        },
+        "process_memory_analysis": {
+            "difference_mb": 0.01,
+            "status": "Increased"
+        }
+    }
+}
