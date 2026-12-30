@@ -1,3 +1,4 @@
+import FunctionProfile from "./components/FunctionProfile";
 import LiveMonitoring from "./components/LiveMonitoring";
 import "./App.css";
 import FlameGraph from "./components/FlameGraph";
@@ -41,6 +42,8 @@ function App() {
       <LiveMonitoring />
       
       <FlameGraph data={sampleProfile} />
+
+      <FunctionProfile />
 
       <footer>
         TachyonPulse | Performance Monitoring System
