@@ -1,0 +1,22 @@
+[
+    {
+        "timestamp": 1798730227.0487082,
+        "cpu_usage": 13.7,
+        "memory_usage": 67.9
+    },
+    {
+        "timestamp": 1798730228.0595906,
+        "cpu_usage": 8.4,
+        "memory_usage": 67.9
+    },
+    {
+        "timestamp": 1798730259.7399118,
+        "cpu_usage": 11.6,
+        "memory_usage": 68.3
+    },
+    {
+        "timestamp": 1798730260.7709491,
+        "cpu_usage": 9.1,
+        "memory_usage": 68.2
+    }
+]

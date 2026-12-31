@@ -1,3 +1,4 @@
+import HistoricalMetrics from "./components/HistoricalMetrics";
 import FunctionProfile from "./components/FunctionProfile";
 import LiveMonitoring from "./components/LiveMonitoring";
 import "./App.css";
@@ -44,6 +45,8 @@ function App() {
       <FlameGraph data={sampleProfile} />
 
       <FunctionProfile />
+
+      <HistoricalMetrics />
 
       <footer>
         TachyonPulse | Performance Monitoring System
