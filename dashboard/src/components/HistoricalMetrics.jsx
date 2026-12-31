@@ -1,4 +1,4 @@
-
+import HistoricalMetricsChart from "./HistoricalMetricsChart";
 import { useEffect, useState } from "react";
 
 function HistoricalMetrics() {
@@ -22,6 +22,8 @@ function HistoricalMetrics() {
   return (
     <div style={{ padding: "20px" }}>
       <h2>Historical Performance Monitoring</h2>
+      
+      <HistoricalMetricsChart history={history} />
 
       {error && <p>{error}</p>}
 
