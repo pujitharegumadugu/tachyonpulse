@@ -18,5 +18,585 @@
         "timestamp": 1798730260.7709491,
         "cpu_usage": 9.1,
         "memory_usage": 68.2
+    },
+    {
+        "timestamp": 1798806887.211197,
+        "cpu_usage": 5.2,
+        "memory_usage": 63.2
+    },
+    {
+        "timestamp": 1798806893.2359412,
+        "cpu_usage": 2.6,
+        "memory_usage": 63.1
+    },
+    {
+        "timestamp": 1798806899.25737,
+        "cpu_usage": 2.3,
+        "memory_usage": 62.5
+    },
+    {
+        "timestamp": 1798806926.4874372,
+        "cpu_usage": 5.6,
+        "memory_usage": 63.1
+    },
+    {
+        "timestamp": 1798806932.512743,
+        "cpu_usage": 1.9,
+        "memory_usage": 63.2
+    },
+    {
+        "timestamp": 1798806938.540122,
+        "cpu_usage": 4.0,
+        "memory_usage": 63.0
+    },
+    {
+        "timestamp": 1798807158.349993,
+        "cpu_usage": 8.8,
+        "memory_usage": 66.9
+    },
+    {
+        "timestamp": 1798807164.3694696,
+        "cpu_usage": 2.3,
+        "memory_usage": 66.7
+    },
+    {
+        "timestamp": 1798807170.391098,
+        "cpu_usage": 2.8,
+        "memory_usage": 66.5
+    },
+    {
+        "timestamp": 1798807176.415082,
+        "cpu_usage": 5.5,
+        "memory_usage": 66.6
+    },
+    {
+        "timestamp": 1798807182.422831,
+        "cpu_usage": 3.0,
+        "memory_usage": 68.0
+    },
+    {
+        "timestamp": 1798807188.435144,
+        "cpu_usage": 3.4,
+        "memory_usage": 68.2
+    },
+    {
+        "timestamp": 1798807194.4471793,
+        "cpu_usage": 4.4,
+        "memory_usage": 68.1
+    },
+    {
+        "timestamp": 1798807200.4582717,
+        "cpu_usage": 3.5,
+        "memory_usage": 68.4
+    },
+    {
+        "timestamp": 1798807206.4674084,
+        "cpu_usage": 2.2,
+        "memory_usage": 69.2
+    },
+    {
+        "timestamp": 1798807212.4757352,
+        "cpu_usage": 3.8,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807218.4851632,
+        "cpu_usage": 3.2,
+        "memory_usage": 68.4
+    },
+    {
+        "timestamp": 1798807224.493943,
+        "cpu_usage": 4.3,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807230.517985,
+        "cpu_usage": 2.3,
+        "memory_usage": 68.3
+    },
+    {
+        "timestamp": 1798807236.5278535,
+        "cpu_usage": 5.0,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807242.5374854,
+        "cpu_usage": 4.1,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807248.5456243,
+        "cpu_usage": 3.8,
+        "memory_usage": 68.7
+    },
+    {
+        "timestamp": 1798807254.5566506,
+        "cpu_usage": 3.3,
+        "memory_usage": 68.4
+    },
+    {
+        "timestamp": 1798807260.5673926,
+        "cpu_usage": 3.5,
+        "memory_usage": 68.6
+    },
+    {
+        "timestamp": 1798807266.577856,
+        "cpu_usage": 3.5,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807272.5870254,
+        "cpu_usage": 3.4,
+        "memory_usage": 68.6
+    },
+    {
+        "timestamp": 1798807278.5957708,
+        "cpu_usage": 4.3,
+        "memory_usage": 68.8
+    },
+    {
+        "timestamp": 1798807284.6036777,
+        "cpu_usage": 3.4,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807290.614312,
+        "cpu_usage": 2.9,
+        "memory_usage": 68.7
+    },
+    {
+        "timestamp": 1798807296.6275277,
+        "cpu_usage": 4.1,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807302.6390207,
+        "cpu_usage": 3.8,
+        "memory_usage": 68.6
+    },
+    {
+        "timestamp": 1798807308.649385,
+        "cpu_usage": 3.1,
+        "memory_usage": 68.6
+    },
+    {
+        "timestamp": 1798807314.6574996,
+        "cpu_usage": 3.5,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807320.6661062,
+        "cpu_usage": 4.2,
+        "memory_usage": 68.9
+    },
+    {
+        "timestamp": 1798807326.6773791,
+        "cpu_usage": 5.1,
+        "memory_usage": 68.2
+    },
+    {
+        "timestamp": 1798807332.6887064,
+        "cpu_usage": 3.7,
+        "memory_usage": 69.1
+    },
+    {
+        "timestamp": 1798807338.6985993,
+        "cpu_usage": 3.5,
+        "memory_usage": 69.6
+    },
+    {
+        "timestamp": 1798807344.7094948,
+        "cpu_usage": 3.8,
+        "memory_usage": 69.4
+    },
+    {
+        "timestamp": 1798807350.718997,
+        "cpu_usage": 6.0,
+        "memory_usage": 69.7
+    },
+    {
+        "timestamp": 1798807356.7342618,
+        "cpu_usage": 4.8,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807362.7414033,
+        "cpu_usage": 3.5,
+        "memory_usage": 68.7
+    },
+    {
+        "timestamp": 1798807368.7540162,
+        "cpu_usage": 4.1,
+        "memory_usage": 68.8
+    },
+    {
+        "timestamp": 1798807374.765382,
+        "cpu_usage": 4.9,
+        "memory_usage": 68.9
+    },
+    {
+        "timestamp": 1798807380.7760386,
+        "cpu_usage": 3.8,
+        "memory_usage": 69.1
+    },
+    {
+        "timestamp": 1798807386.7858331,
+        "cpu_usage": 4.6,
+        "memory_usage": 68.9
+    },
+    {
+        "timestamp": 1798807392.7974904,
+        "cpu_usage": 3.0,
+        "memory_usage": 68.3
+    },
+    {
+        "timestamp": 1798807398.8085878,
+        "cpu_usage": 3.4,
+        "memory_usage": 68.8
+    },
+    {
+        "timestamp": 1798807404.8179111,
+        "cpu_usage": 4.3,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807410.826592,
+        "cpu_usage": 4.3,
+        "memory_usage": 68.6
+    },
+    {
+        "timestamp": 1798807416.836071,
+        "cpu_usage": 5.7,
+        "memory_usage": 68.4
+    },
+    {
+        "timestamp": 1798807422.8453531,
+        "cpu_usage": 4.0,
+        "memory_usage": 69.1
+    },
+    {
+        "timestamp": 1798807428.8555403,
+        "cpu_usage": 3.1,
+        "memory_usage": 68.7
+    },
+    {
+        "timestamp": 1798807434.8638794,
+        "cpu_usage": 3.9,
+        "memory_usage": 68.6
+    },
+    {
+        "timestamp": 1798807440.875823,
+        "cpu_usage": 4.9,
+        "memory_usage": 68.7
+    },
+    {
+        "timestamp": 1798807446.8837574,
+        "cpu_usage": 4.0,
+        "memory_usage": 68.7
+    },
+    {
+        "timestamp": 1798807452.8966732,
+        "cpu_usage": 3.6,
+        "memory_usage": 68.2
+    },
+    {
+        "timestamp": 1798807458.9046788,
+        "cpu_usage": 3.4,
+        "memory_usage": 68.2
+    },
+    {
+        "timestamp": 1798807464.9136763,
+        "cpu_usage": 4.3,
+        "memory_usage": 68.3
+    },
+    {
+        "timestamp": 1798807470.921924,
+        "cpu_usage": 5.1,
+        "memory_usage": 68.9
+    },
+    {
+        "timestamp": 1798807476.9291024,
+        "cpu_usage": 3.7,
+        "memory_usage": 68.7
+    },
+    {
+        "timestamp": 1798807482.939915,
+        "cpu_usage": 3.8,
+        "memory_usage": 68.4
+    },
+    {
+        "timestamp": 1798807488.9487,
+        "cpu_usage": 3.4,
+        "memory_usage": 68.8
+    },
+    {
+        "timestamp": 1798807494.9558105,
+        "cpu_usage": 3.7,
+        "memory_usage": 68.6
+    },
+    {
+        "timestamp": 1798807500.9630978,
+        "cpu_usage": 5.9,
+        "memory_usage": 69.5
+    },
+    {
+        "timestamp": 1798807506.9713664,
+        "cpu_usage": 6.2,
+        "memory_usage": 68.4
+    },
+    {
+        "timestamp": 1798807512.9819794,
+        "cpu_usage": 3.0,
+        "memory_usage": 68.3
+    },
+    {
+        "timestamp": 1798807518.9931118,
+        "cpu_usage": 3.3,
+        "memory_usage": 68.0
+    },
+    {
+        "timestamp": 1798807525.0012429,
+        "cpu_usage": 7.4,
+        "memory_usage": 68.3
+    },
+    {
+        "timestamp": 1798807531.0097919,
+        "cpu_usage": 6.9,
+        "memory_usage": 69.4
+    },
+    {
+        "timestamp": 1798807537.0178335,
+        "cpu_usage": 5.7,
+        "memory_usage": 68.2
+    },
+    {
+        "timestamp": 1798807543.0294874,
+        "cpu_usage": 3.5,
+        "memory_usage": 68.9
+    },
+    {
+        "timestamp": 1798807549.0404382,
+        "cpu_usage": 3.1,
+        "memory_usage": 68.3
+    },
+    {
+        "timestamp": 1798807555.0502374,
+        "cpu_usage": 7.0,
+        "memory_usage": 69.2
+    },
+    {
+        "timestamp": 1798807561.057757,
+        "cpu_usage": 6.9,
+        "memory_usage": 69.7
+    },
+    {
+        "timestamp": 1798807567.1035106,
+        "cpu_usage": 3.6,
+        "memory_usage": 70.9
+    },
+    {
+        "timestamp": 1798807573.1150198,
+        "cpu_usage": 3.7,
+        "memory_usage": 69.5
+    },
+    {
+        "timestamp": 1798807579.1274269,
+        "cpu_usage": 3.3,
+        "memory_usage": 69.9
+    },
+    {
+        "timestamp": 1798807585.1400104,
+        "cpu_usage": 3.9,
+        "memory_usage": 69.2
+    },
+    {
+        "timestamp": 1798807591.1491494,
+        "cpu_usage": 5.4,
+        "memory_usage": 69.4
+    },
+    {
+        "timestamp": 1798807597.1580393,
+        "cpu_usage": 4.2,
+        "memory_usage": 69.3
+    },
+    {
+        "timestamp": 1798807603.1703901,
+        "cpu_usage": 3.0,
+        "memory_usage": 68.9
+    },
+    {
+        "timestamp": 1798807609.1817684,
+        "cpu_usage": 3.7,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807615.194487,
+        "cpu_usage": 5.5,
+        "memory_usage": 69.3
+    },
+    {
+        "timestamp": 1798807621.202757,
+        "cpu_usage": 8.1,
+        "memory_usage": 70.5
+    },
+    {
+        "timestamp": 1798807627.2138608,
+        "cpu_usage": 4.5,
+        "memory_usage": 69.3
+    },
+    {
+        "timestamp": 1798807633.2256103,
+        "cpu_usage": 2.6,
+        "memory_usage": 70.1
+    },
+    {
+        "timestamp": 1798807639.233933,
+        "cpu_usage": 2.6,
+        "memory_usage": 68.8
+    },
+    {
+        "timestamp": 1798807645.2459233,
+        "cpu_usage": 4.5,
+        "memory_usage": 69.6
+    },
+    {
+        "timestamp": 1798807651.2544768,
+        "cpu_usage": 5.7,
+        "memory_usage": 70.7
+    },
+    {
+        "timestamp": 1798807657.2644053,
+        "cpu_usage": 7.7,
+        "memory_usage": 68.9
+    },
+    {
+        "timestamp": 1798807663.273676,
+        "cpu_usage": 2.7,
+        "memory_usage": 69.1
+    },
+    {
+        "timestamp": 1798807669.2862563,
+        "cpu_usage": 3.7,
+        "memory_usage": 69.4
+    },
+    {
+        "timestamp": 1798807675.2942774,
+        "cpu_usage": 3.5,
+        "memory_usage": 69.0
+    },
+    {
+        "timestamp": 1798807681.3044236,
+        "cpu_usage": 7.6,
+        "memory_usage": 69.6
+    },
+    {
+        "timestamp": 1798807687.3144772,
+        "cpu_usage": 6.6,
+        "memory_usage": 68.8
+    },
+    {
+        "timestamp": 1798807693.3259904,
+        "cpu_usage": 2.9,
+        "memory_usage": 68.7
+    },
+    {
+        "timestamp": 1798807699.3353398,
+        "cpu_usage": 3.4,
+        "memory_usage": 68.5
+    },
+    {
+        "timestamp": 1798807705.3444748,
+        "cpu_usage": 3.0,
+        "memory_usage": 69.3
+    },
+    {
+        "timestamp": 1798807711.3525734,
+        "cpu_usage": 6.2,
+        "memory_usage": 69.0
+    },
+    {
+        "timestamp": 1798807717.3616865,
+        "cpu_usage": 4.4,
+        "memory_usage": 69.3
+    },
+    {
+        "timestamp": 1798807723.3709307,
+        "cpu_usage": 3.6,
+        "memory_usage": 68.6
+    },
+    {
+        "timestamp": 1798807729.3802724,
+        "cpu_usage": 3.7,
+        "memory_usage": 69.3
+    },
+    {
+        "timestamp": 1798807735.3901455,
+        "cpu_usage": 9.1,
+        "memory_usage": 69.0
+    },
+    {
+        "timestamp": 1798807741.4025035,
+        "cpu_usage": 9.8,
+        "memory_usage": 70.1
+    },
+    {
+        "timestamp": 1798807747.4125543,
+        "cpu_usage": 6.2,
+        "memory_usage": 66.4
+    },
+    {
+        "timestamp": 1798807753.4227545,
+        "cpu_usage": 0.0,
+        "memory_usage": 65.1
+    },
+    {
+        "timestamp": 1798808402.7508614,
+        "cpu_usage": 3.6,
+        "memory_usage": 67.5
+    },
+    {
+        "timestamp": 1798808408.7626185,
+        "cpu_usage": 8.6,
+        "memory_usage": 67.7
+    },
+    {
+        "timestamp": 1798808414.777362,
+        "cpu_usage": 4.6,
+        "memory_usage": 69.2
+    },
+    {
+        "timestamp": 1798808420.7868927,
+        "cpu_usage": 3.9,
+        "memory_usage": 67.2
+    },
+    {
+        "timestamp": 1798808426.7963617,
+        "cpu_usage": 4.1,
+        "memory_usage": 66.6
+    },
+    {
+        "timestamp": 1798808432.8077855,
+        "cpu_usage": 9.0,
+        "memory_usage": 66.8
+    },
+    {
+        "timestamp": 1798808438.816692,
+        "cpu_usage": 3.0,
+        "memory_usage": 67.6
+    },
+    {
+        "timestamp": 1798808444.8330333,
+        "cpu_usage": 6.1,
+        "memory_usage": 69.0
+    },
+    {
+        "timestamp": 1798808450.8420148,
+        "cpu_usage": 7.1,
+        "memory_usage": 69.1
+    },
+    {
+        "timestamp": 1798808456.85244,
+        "cpu_usage": 4.8,
+        "memory_usage": 67.1
     }
 ]
